@@ -1,1 +1,1 @@
-CCIT Holic 프로젝트
+[CCIT] Holic 프로젝트 소개
